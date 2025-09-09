@@ -1,0 +1,22 @@
+{
+  "name": "flowsync-landing",
+  "version": "1.0.0",
+  "description": "Modern SaaS landing page for FlowSync productivity tool",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx http-server . -p 3000 -o",
+    "start": "npx http-server . -p 3000",
+    "serve": "npx http-server . -p 8080 -o"
+  },
+  "keywords": [
+    "saas",
+    "landing-page",
+    "productivity",
+    "modern-design"
+  ],
+  "author": "FlowSync Team",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
